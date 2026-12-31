@@ -4,5 +4,5 @@ class Post < ApplicationRecord
 
     validates :title, presence: true, length: { maximum: MAX_TITLE_LENGTH }
     validates :description, presence: true, length: { maximum: MAX_DESCRIPTION_LENGTH }
-    validates_inclusion_of :is_bloggable, in: [true, false]
+    validates_inclusion_of :is_bloggable, in: [ true, false ]
 end
